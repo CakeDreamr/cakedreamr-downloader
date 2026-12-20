@@ -1,15 +1,16 @@
+@@ -146,10 +146,6 @@ def x_post_is_gif(metadata):
 def get_metadata(url):
-command = [
-"yt-dlp",
+    command = [
+        "yt-dlp",
         "--js-runtimes",
         "deno",
         "--extractor-args",
         "youtubepot-bgutilhttp:base_url=http://127.0.0.1:4416",
-"--no-playlist",
-"--dump-single-json",
-"--skip-download",
+        "--no-playlist",
+        "--dump-single-json",
+        "--skip-download",
 @@ -232,130 +228,6 @@ async def root():
-}
+    }
 
 
 @app.get("/debug/youtube")
@@ -141,14 +142,14 @@ async def download_video(request: DownloadRequest):
 
 @@ -430,12 +302,6 @@ async def download_video(request: DownloadRequest):
 
-command = [
-"yt-dlp",
+        command = [
+            "yt-dlp",
             "--js-runtimes",
             "deno",
             "--extractor-args",
             "youtube:player-client=web",
             "--extractor-args",
             "youtubepot-bgutilhttp:base_url=http://127.0.0.1:4416",
-"--no-playlist",
-"--max-filesize",
-"500M",
+            "--no-playlist",
+            "--max-filesize",
+            "500M",
